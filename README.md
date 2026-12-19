@@ -166,4 +166,3 @@ test/api.test.js  one or more tests for every reviewer check
 There is no frontend. This is an API, meant to be called with curl or by another
 program.# bookmark-service
 
-# bookmark-service
